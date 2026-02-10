@@ -8,5 +8,6 @@ yarn*
 src/config/**
 !src/config/default
 !src/config/default/**
+!src/config/index.cjs
 *.lock
 *.old
