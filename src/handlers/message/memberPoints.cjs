@@ -1,7 +1,7 @@
 const { Message } = require("discord.js");
-const { getUserProp, getRandom } = require("../../helper");
-const { writableConfig } = require("../../config");
-const { getDefaultLevelupAttachment, getLevelupAttachment, getLevel } = require("../../helpers/level");
+const { getUserProp, getRandom } = require("../../helper.cjs");
+const { writableConfig } = require("../../config/index.cjs");
+const { getDefaultLevelupAttachment, getLevelupAttachment, getLevel } = require("../../helpers/level.cjs");
 
 /**
  * Handles member points.

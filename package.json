@@ -1,6 +1,7 @@
 {
   "name": "kb-bot",
-  "version": "3.0.1",
+  "version": "3.1.0",
+  "type": "module",
   "description": "Koba Bois discord bot",
   "main": "src/index.js",
   "scripts": {
@@ -11,10 +12,11 @@
   "author": "d4n1551",
   "license": "ISC",
   "dependencies": {
+    "canvas": "^2.11.2",
     "chokidar": "^3.5.3",
-    "discord.js": "^13.6.0",
+    "discord.js": "^14.17.3",
+    "dotenv": "^16.4.7",
     "json-data-proxy": "^0.2.3",
-    "canvas": "^2.9.1",
     "simple-get": "^4.0.1",
     "timestring": "^6.0.0"
   }

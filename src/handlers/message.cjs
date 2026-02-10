@@ -1,7 +1,7 @@
 const { Client, GuildMember, TextChannel, Message } = require("discord.js");
-const { createHandler, EVENT_TYPE } = require("../createHandler");
-const { getUserProp, getRandom } = require("../helper");
-const {getConfig} = require("../config");
+const { createHandler, EVENT_TYPE } = require("../createHandler.cjs");
+const { getUserProp, getRandom } = require("../helper.cjs");
+const {getConfig} = require("../config/index.cjs");
 const fs = require("fs");
 const path = require("path");
 const KEY = "messageCreate";

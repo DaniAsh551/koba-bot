@@ -8,3 +8,5 @@ yarn*
 src/config/**
 !src/config/default
 !src/config/default/**
+*.lock
+*.old

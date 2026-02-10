@@ -1,7 +1,7 @@
-const { Message, Client, MessageEmbed } = require("discord.js");
-const { createHandler, EVENT_TYPE } = require("../createHandler");
-const {getConfig} = require("../config");
-const {getUserProp} = require("../helper");
+const { Message, Client, EmbedBuilder } = require("discord.js");
+const { createHandler, EVENT_TYPE } = require("../createHandler.cjs");
+const {getConfig} = require("../config/index.cjs");
+const {getUserProp} = require("../helper.cjs");
 const colors = require("../colors.json");
 const KEY = "games";
 
@@ -14,7 +14,7 @@ async function games({ args, message, config }) {
   let gameNames = playConfig.games.map(g => g.name).sort();
   let games = gameNames.map(name => playConfig.games.filter(g => g.name == name)[0]).filter(x => x);
 
-  let embed = new MessageEmbed()
+  let embed = new EmbedBuilder()
     .setColor(colors.blue_crayola.hex)
     .setTitle(
       `Hi ${getUserProp(
@@ -32,7 +32,7 @@ async function games({ args, message, config }) {
   }));
 
   embed.addFields(fields);
-  return embed;
+  return { embeds: [embed] };
 }
 
 module.exports = createHandler(

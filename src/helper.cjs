@@ -1,5 +1,5 @@
 const { User, Channel } = require("discord.js");
-const {getConfig} = require("./config");
+const {getConfig} = require("./config/index.cjs");
 
 const userPropRegex = /({user\.([^}]*))(})/gm;
 
