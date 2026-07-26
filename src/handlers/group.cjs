@@ -1,7 +1,7 @@
-const { Message, Client, MessageEmbed } = require("discord.js");
+const { Message, Client, EmbedBuilder } = require("discord.js");
 const KEY = "group";
-const { createHandler, EVENT_TYPE } = require("../createHandler");
-const { getUserProp } = require("../helper");
+const { createHandler, EVENT_TYPE } = require("../createHandler.cjs");
+const { getUserProp } = require("../helper.cjs");
 
 /**
  * Groups a given set of messages into specified no of groups
@@ -40,7 +40,7 @@ async function help({ args, message, config, handlers }) {
     groups[groupWithLeast].push(elem);
   }
 
-  let embed = new MessageEmbed()
+  let embed = new EmbedBuilder()
     .setColor("#0099ff")
     .setTitle(
       `Hi ${getUserProp(
@@ -55,7 +55,7 @@ async function help({ args, message, config, handlers }) {
   }));
 
   embed.addFields(fields);
-  return embed;
+  return {embeds: embed};
 }
 
 module.exports = createHandler(

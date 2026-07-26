@@ -1,3 +1,8 @@
+## v3.1.0
+- Updated discordjs
+- Started conversion to mjs
+- Stopped bot from crashing when some files not found
+
 ## v1.1.1 (5th Jan 2021):
 - Added `version` command
 

@@ -1,6 +1,6 @@
-const { Message, Client, MessageEmbed, Guild, Emoji } = require("discord.js");
-const { createHandler, EVENT_TYPE } = require("../createHandler");
-const { getUserProp } = require("../helper");
+const { Message, Client, EmbedBuilder, Guild, Emoji } = require("discord.js");
+const { createHandler, EVENT_TYPE } = require("../createHandler.cjs");
+const { getUserProp } = require("../helper.cjs");
 const KEY = "quickpoll";
 
 const MAX_OPTIONS = 26;
@@ -24,7 +24,7 @@ async function quickpoll({ args, message, config, handlers, client }) {
   let reactions = chunks
     .filter((_,i) => i>0).map((_,i) => getEmoji(i));
 
-  // let response = new MessageEmbed()
+  // let response = new EmbedBuilder()
   //   .setColor("#0099ff")
   //   .setTitle(
   //     `${getUserProp(

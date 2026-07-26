@@ -1,6 +1,6 @@
 const { Message, Client } = require("discord.js");
 const KEY = "version";
-const { createHandler, EVENT_TYPE } = require("../createHandler");
+const { createHandler, EVENT_TYPE } = require("../createHandler.cjs");
 const { version } = require("../../package.json");
 
 /**

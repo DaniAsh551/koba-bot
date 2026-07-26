@@ -1,8 +1,8 @@
 const { Message, Client } = require("discord.js");
-const { createHandler, EVENT_TYPE } = require("../createHandler");
-const { getUserProp } = require("../helper");
-const { getConfig } = require("../config");
-const { getDefaultLevelupAttachment, getLevelupAttachment, getLevel } = require("../helpers/level");
+const { createHandler, EVENT_TYPE } = require("../createHandler.cjs");
+const { getUserProp } = require("../helper.cjs");
+const { getConfig } = require("../config/index.cjs");
+const { getDefaultLevelupAttachment, getLevelupAttachment, getLevel } = require("../helpers/level.cjs");
 const KEY = "level";
 
 /**

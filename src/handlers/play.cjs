@@ -1,10 +1,10 @@
 const ts = require('timestring');
 
 const { Message, Client, ReplyMessageOptions } = require("discord.js");
-const { buildPlayMessage, getUserProp } = require("../helper");
-const { getConfig } = require("../config")
+const { buildPlayMessage, getUserProp } = require("../helper.cjs");
+const { getConfig } = require("../config/index.cjs")
 const KEY = "play";
-const { createHandler, EVENT_TYPE } = require("../createHandler");
+const { createHandler, EVENT_TYPE } = require("../createHandler.cjs");
 
 const help = () => `Type 'play [game]'
     OR
